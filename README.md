@@ -161,5 +161,5 @@ http://127.0.0.1:7860
 ---
 
 <p align="center">Made with ❤️ for the Local AI Community by PacifAIst </br> <a href="https://whydonate.com/en/fundraising/support-100-free-open-source-github-repositories/">
-  <img src="assets/button.png" alt="Donate" height="84">
+  <img src="images/button.png" alt="Donate" height="84">
 </a> </p>
